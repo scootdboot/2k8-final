@@ -568,7 +568,7 @@
 		(instances
 			(project "2k8-final"
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/1de724e4-5b39-4f48-a116-132f817ed7f1"
-					(reference "C?")
+					(reference "C6")
 					(unit 1)
 				)
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/7b38fc6b-a94e-4e2e-9af0-9c02e15fabb2"
@@ -576,7 +576,7 @@
 					(unit 1)
 				)
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/855b1f5a-6982-46ba-8b16-3b639dfa55aa"
-					(reference "C?")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -744,7 +744,7 @@
 		(instances
 			(project "2k8-final"
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/1de724e4-5b39-4f48-a116-132f817ed7f1"
-					(reference "R?")
+					(reference "R10")
 					(unit 1)
 				)
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/7b38fc6b-a94e-4e2e-9af0-9c02e15fabb2"
@@ -752,7 +752,7 @@
 					(unit 1)
 				)
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/855b1f5a-6982-46ba-8b16-3b639dfa55aa"
-					(reference "R?")
+					(reference "R11")
 					(unit 1)
 				)
 			)
