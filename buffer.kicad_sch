@@ -673,12 +673,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "78a9684b-77f6-461d-a6d3-9672ab5f3cb7")
+			(uuid "4fe88ce1-42c4-4fa5-ab78-0c065dc0981d")
 		)
 		(instances
 			(project "2k8-final"
+				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/2af8e0fc-ebea-4ab7-bc08-232e93f58f02"
+					(reference "#PWR012")
+					(unit 1)
+				)
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/72b59e9c-a4c2-460f-bc13-b07723e8f5ba"
 					(reference "#PWR016")
+					(unit 1)
+				)
+				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/ec4fdeea-1868-4bd4-a124-ed1e654b0e22"
+					(reference "#PWR010")
 					(unit 1)
 				)
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/f0f13211-f791-43c5-9cf0-2324f6155920"
@@ -755,12 +763,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "c730351b-9d64-46df-be30-97b327503435")
+			(uuid "c1529c11-e5bd-4ae9-b1b4-b3e1346cf249")
 		)
 		(instances
 			(project "2k8-final"
+				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/2af8e0fc-ebea-4ab7-bc08-232e93f58f02"
+					(reference "#PWR018")
+					(unit 1)
+				)
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/72b59e9c-a4c2-460f-bc13-b07723e8f5ba"
 					(reference "#PWR017")
+					(unit 1)
+				)
+				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/ec4fdeea-1868-4bd4-a124-ed1e654b0e22"
+					(reference "#PWR011")
 					(unit 1)
 				)
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/f0f13211-f791-43c5-9cf0-2324f6155920"
@@ -881,24 +897,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "17bf2064-fcdd-407e-8338-c3282f55c924")
+			(uuid "62d5aacc-c961-4d60-b6c4-fb75d7e9a63d")
 		)
 		(pin "4"
-			(uuid "8356b6a6-e151-4f02-b038-d4e1ba9e527b")
+			(uuid "041890e2-c23f-4c92-b0d8-18762ee4cc87")
 		)
 		(pin "5"
-			(uuid "164456a0-00bf-4ad2-b53c-72c749997a3f")
+			(uuid "df27acf9-9751-4801-b282-d3d76d2482df")
 		)
 		(pin "2"
-			(uuid "c0f41032-10a8-43fe-835f-dc97ef765e28")
+			(uuid "359eb59f-d173-489b-a5a0-6726923791f0")
 		)
 		(pin "3"
-			(uuid "8523f67b-b45f-4f01-8fdd-ab586dd64ac6")
+			(uuid "7fdc9673-4a60-4736-a463-2cbf5f96f63a")
 		)
 		(instances
 			(project "2k8-final"
+				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/2af8e0fc-ebea-4ab7-bc08-232e93f58f02"
+					(reference "U8")
+					(unit 1)
+				)
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/72b59e9c-a4c2-460f-bc13-b07723e8f5ba"
 					(reference "U5")
+					(unit 1)
+				)
+				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/ec4fdeea-1868-4bd4-a124-ed1e654b0e22"
+					(reference "U7")
 					(unit 1)
 				)
 				(path "/9ccada09-9ec5-4c57-ab6f-ce02915f9e22/f0f13211-f791-43c5-9cf0-2324f6155920"
