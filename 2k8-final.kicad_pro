@@ -683,9 +683,14 @@
         "filename": "2k8-final.kicad_sch",
         "name": "2k8-final",
         "uuid": "9ccada09-9ec5-4c57-ab6f-ce02915f9e22"
+      },
+      {
+        "filename": "sallen-key-low-pass.kicad_sch",
+        "name": "sallen-key-low-pass",
+        "uuid": "18bde4a6-a170-4405-8844-9971eae40c3b"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-21,C1-4,R1-5,R7-8,U1-4",
+    "used_designators": "#FLG1-3,#PWR1-24,C1-4,C8,R1-5,R7-8,R12,U1-4,U9",
     "variants": []
   },
   "sheets": [
@@ -736,6 +741,10 @@
     [
       "855b1f5a-6982-46ba-8b16-3b639dfa55aa",
       "ac-coupling2"
+    ],
+    [
+      "18bde4a6-a170-4405-8844-9971eae40c3b",
+      "sallen-key-low-pass"
     ]
   ],
   "text_variables": {},
