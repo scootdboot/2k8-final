@@ -754,6 +754,14 @@
     [
       "734fbc11-5dfe-4e13-ac77-5d5b3b831fcc",
       "sallen-key-high-pass"
+    ],
+    [
+      "ccc1b568-4298-42c0-b0a1-47acde7d20de",
+      "sensor"
+    ],
+    [
+      "1ae4cdc4-d579-4a48-8475-321b73cc08de",
+      "ADC"
     ]
   ],
   "text_variables": {},
