@@ -688,9 +688,14 @@
         "filename": "sallen-key-low-pass.kicad_sch",
         "name": "sallen-key-low-pass",
         "uuid": "18bde4a6-a170-4405-8844-9971eae40c3b"
+      },
+      {
+        "filename": "sallen-key-high-pass.kicad_sch",
+        "name": "sallen-key-high-pass",
+        "uuid": "734fbc11-5dfe-4e13-ac77-5d5b3b831fcc"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-24,C1-4,C8,R1-5,R7-8,R12,U1-4,U9",
+    "used_designators": "#FLG1-3,#PWR1-27,C1-4,C8-9,R1-5,R7-8,R12-13,U1-4,U9-10",
     "variants": []
   },
   "sheets": [
@@ -745,6 +750,10 @@
     [
       "18bde4a6-a170-4405-8844-9971eae40c3b",
       "sallen-key-low-pass"
+    ],
+    [
+      "734fbc11-5dfe-4e13-ac77-5d5b3b831fcc",
+      "sallen-key-high-pass"
     ]
   ],
   "text_variables": {},
